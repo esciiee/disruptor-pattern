@@ -1,0 +1,29 @@
+# Build artifacts
+/build/
+bin/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiler outputs
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# Editor / OS files
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# clangd artifacts
+.cache
+compile_commands.json
+
